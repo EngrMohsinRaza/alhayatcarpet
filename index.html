@@ -3,16 +3,85 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="theme-color" content="#f8f5ee" />
+    <meta name="theme-color" content="#100948" />
     <title>Al Hayat Carpet Factory | مصنع الحياة للسجاد</title>
     <meta
-      name="description"
+      name="description" lang="en" data-description-ar="مصنع الحياة للسجاد في الدمام. نصنع السجاد والموكيت بتصاميم مخصصة في المملكة العربية السعودية منذ عام ١٩٩٩."
       content="Al Hayat Carpet Factory — Saudi-made carpets, rugs and custom designs since 1999."
     />
-    <link rel="icon" type="image/png" href="logo.png" />
+
+    <link rel="icon" type="image/png" sizes="32x32" href="emblem-32.png" />
+    <link rel="icon" type="image/png" sizes="64x64" href="emblem-64.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="emblem-180.png" />
     <link rel="preload" as="image" href="hero.png" />
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
+    <link rel="canonical" href="https://hayat-carpet.com/" />
+    <meta name="robots" content="index, follow" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://hayat-carpet.com/#organization",
+            "url": "https://hayat-carpet.com/",
+            "name": "Al Hayat Carpet Factory",
+            "alternateName": "مصنع الحياة للسجاد",
+            "logo": "https://hayat-carpet.com/alhayat-header.png",
+            "foundingDate": "1999",
+            "telephone": "+966599004206",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Dammam",
+              "addressCountry": "SA"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://hayat-carpet.com/#website",
+            "url": "https://hayat-carpet.com/",
+            "name": "Al Hayat Carpet Factory",
+            "alternateName": "مصنع الحياة للسجاد",
+            "inLanguage": [
+              "en",
+              "ar"
+            ],
+            "publisher": {
+              "@id": "https://hayat-carpet.com/#organization"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://hayat-carpet.com/#webpage",
+            "url": "https://hayat-carpet.com/",
+            "name": "Al Hayat Carpet Factory | مصنع الحياة للسجاد",
+            "inLanguage": [
+              "en",
+              "ar"
+            ],
+            "description": [
+              {
+                "@language": "en",
+                "@value": "Al Hayat Carpet Factory — Saudi-made carpets, rugs and custom designs since 1999."
+              },
+              {
+                "@language": "ar",
+                "@value": "مصنع الحياة للسجاد في الدمام. نصنع السجاد والموكيت بتصاميم مخصصة في المملكة العربية السعودية منذ عام ١٩٩٩."
+              }
+            ],
+            "isPartOf": {
+              "@id": "https://hayat-carpet.com/#website"
+            },
+            "about": {
+              "@id": "https://hayat-carpet.com/#organization"
+            }
+          }
+        ]
+      }
+    </script>
+    <link rel="stylesheet" href="privacy.css" />
+    <script src="privacy.js" defer></script>
   </head>
   <body id="top">
     <a
@@ -24,6 +93,11 @@
     >
     <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="defs">
       <defs>
+        <clipPath id="hero-cut" clipPathUnits="objectBoundingBox">
+          <path
+            d="M.56 .024 C.616 -.018 .75 0 .81 .05 C.979 .166 1 .358 1 .47 C1 .703 .708 .996 .316 .996 C.119 .996 0 .89 0 .673 C0 .463 .073 .296 .17 .28 C.29 .26 .368 .35 .44 .29 C.528 .23 .461 .096 .56 .024Z"
+          />
+        </clipPath>
         <symbol id="i-star" viewBox="0 0 24 24">
           <path
             d="M12 1 15.2 4.5H19.5V8.8L23 12l-3.5 3.2v4.3h-4.3L12 23l-3.2-3.5H4.5v-4.3L1 12l3.5-3.2V4.5h4.3Z"
@@ -99,7 +173,7 @@
           data-label-en="Al Hayat Carpet Factory home"
           data-label-ar="الصفحة الرئيسية لمصنع الحياة للسجاد"
           ><img
-            src="header-logo.png"
+            src="alhayat-header.png"
             alt="Al Hayat Carpet Factory"
             data-alt-en="Al Hayat Carpet Factory"
             data-alt-ar="مصنع الحياة للسجاد"
@@ -112,6 +186,9 @@
           data-label-en="Main navigation"
           data-label-ar="التنقل الرئيسي"
         >
+          <a href="#spaces" data-en="Our spaces" data-ar="مساحاتنا"
+            >Our spaces</a
+          >
           <a class="" href="#story" data-en="Our story" data-ar="قصتنا"
             >Our story</a
           ><a class="" href="#work" data-en="Our work" data-ar="أعمالنا"
@@ -129,13 +206,6 @@
               <use href="#i-globe"></use></svg
             ><span lang="ar">عربي ↗</span>
           </button>
-          <a
-            class="btn dark contact-link"
-            href="#contact"
-            data-en="Let's talk ↗"
-            data-ar="تواصل معنا ↗"
-            >Let's talk ↗</a
-          >
           <button
             type="button"
             id="menu"
@@ -152,57 +222,7 @@
     </header>
     <main id="main">
       <section class="hero" aria-labelledby="title">
-        <div class="intro">
-          <svg
-            class="lace"
-            aria-hidden="true"
-            viewBox="-200 -200 400 400"
-            fill="none"
-            stroke="currentColor"
-            stroke-width=".65"
-          >
-            <defs>
-              <g id="petal">
-                <path
-                  d="M0 0-14-35-11-53-22-78-11-95-21-119-9-133 0-165 9-133 21-119 11-95 22-78 11-53 14-35Z"
-                />
-                <path
-                  d="M0-15-9-39 0-55 9-39ZM0-59-15-78 0-99 15-78ZM0-103-13-119 0-139 13-119Z"
-                />
-                <path
-                  d="M0-1V-159M-7-69 7-86m-14 0 14 17M-6-166 0-178l6 12-6 12Z"
-                />
-                <path
-                  d="M0-188 8-168l11-9 2 20 13-5-5 16 12 6-12 10-3 14-4-20-10-8Z"
-                />
-              </g>
-            </defs>
-            <use href="#petal" transform="rotate(0)" />
-            <use href="#petal" transform="rotate(22.5)" />
-            <use href="#petal" transform="rotate(45)" />
-            <use href="#petal" transform="rotate(67.5)" />
-            <use href="#petal" transform="rotate(90)" />
-            <use href="#petal" transform="rotate(112.5)" />
-            <use href="#petal" transform="rotate(135)" />
-            <use href="#petal" transform="rotate(157.5)" />
-            <use href="#petal" transform="rotate(180)" />
-            <use href="#petal" transform="rotate(202.5)" />
-            <use href="#petal" transform="rotate(225)" />
-            <use href="#petal" transform="rotate(247.5)" />
-            <use href="#petal" transform="rotate(270)" />
-            <use href="#petal" transform="rotate(292.5)" />
-            <use href="#petal" transform="rotate(315)" />
-            <use href="#petal" transform="rotate(337.5)" />
-            <circle r="20" />
-            <circle r="25" />
-            <circle r="46" />
-            <circle r="102" />
-            <circle r="105" />
-            <circle r="151" />
-            <circle r="181" />
-            <circle r="184" />
-            <circle r="190" />
-          </svg>
+        <div class="hero-grid">
           <div class="hero-copy">
             <div class="tag">
               <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
@@ -219,6 +239,133 @@
               >
               <em data-en="stories." data-ar="حكايات.">stories.</em>
             </h1>
+            <div
+              class="stage"
+              role="region"
+              tabindex="0"
+              aria-label="Featured carpets"
+              data-label-en="Featured carpets"
+              data-label-ar="مختارات من السجاد"
+            >
+              <div class="scenes">
+                <img
+                  src="hero.png"
+                  alt="Indigo and gold carpet in a sunlit Saudi majlis"
+                  data-alt-en="Indigo and gold carpet in a sunlit Saudi majlis"
+                  data-alt-ar="سجادة كحلية وذهبية في مجلس سعودي تضيئه الشمس"
+                  class="scene current"
+                  width="1329"
+                  height="768"
+                  fetchpriority="high"
+                />
+                <img
+                  src="kashta/kashta-2.webp"
+                  alt="Geometric red border of the Kashta carpet in the sand"
+                  data-alt-en="Geometric red border of the Kashta carpet in the sand"
+                  data-alt-ar="نقوش حمراء هندسية لسجادة كشتة على الرمال"
+                  class="scene"
+                  aria-hidden="true"
+                  loading="lazy"
+                />
+                <img
+                  src="bursa/image.webp"
+                  alt="Deep red patterned carpet and green sofa in a living room"
+                  data-alt-en="Deep red patterned carpet and green sofa in a living room"
+                  data-alt-ar="سجادة حمراء مزخرفة مع أريكة خضراء في غرفة المعيشة"
+                  class="scene"
+                  aria-hidden="true"
+                  loading="lazy"
+                />
+              </div>
+              <button
+                class="magnify circle"
+                id="hero-expand"
+                aria-label="View full photograph"
+                data-label-en="View full photograph"
+                data-label-ar="عرض الصورة كاملة"
+              >
+                <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                  <use href="#i-expand"></use>
+                </svg>
+              </button>
+              <div class="stage-foot">
+                <div class="caption" aria-live="polite" aria-atomic="true">
+                  <div dir="ltr" class="count">
+                    <span id="current">01</span
+                    ><span class="track"><i></i></span>03
+                  </div>
+                  <span id="scene-name">The majlis</span>
+                </div>
+                <div class="arrows">
+                  <button
+                    class="circle"
+                    data-step="-1"
+                    aria-label="Previous carpet"
+                    data-label-en="Previous carpet"
+                    data-label-ar="السجادة السابقة"
+                  >
+                    <svg
+                      aria-hidden="true"
+                      class="icon dir prev"
+                      viewBox="0 0 24 24"
+                    >
+                      <use href="#i-next"></use>
+                    </svg>
+                  </button>
+                  <button
+                    class="circle"
+                    data-step="1"
+                    aria-label="Next carpet"
+                    data-label-en="Next carpet"
+                    data-label-ar="السجادة التالية"
+                  >
+                    <svg
+                      aria-hidden="true"
+                      class="icon dir"
+                      viewBox="0 0 24 24"
+                    >
+                      <use href="#i-next"></use>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="hero-side">
+            <div class="pair">
+              <button
+                type="button"
+                data-gallery="home"
+                data-start="0"
+                aria-label="The colour story"
+                data-label-en="The colour story"
+                data-label-ar="حكاية الألوان"
+              >
+                <img
+                  src="bursa/image_3.webp"
+                  width="800"
+                  height="597"
+                  alt=""
+                  fetchpriority="high"
+                />
+              </button>
+              <button
+                type="button"
+                data-gallery="featured"
+                data-start="1"
+                aria-label="Kashta in detail"
+                data-label-en="Kashta in detail"
+                data-label-ar="تفاصيل كشتة"
+              >
+                <img
+                  src="kashta/kashta-2.webp"
+                  width="1254"
+                  height="1254"
+                  alt=""
+                  fetchpriority="high"
+                />
+              </button>
+            </div>
             <p
               data-en="Woven with heritage, designed for life. Discover carpets that bring comfort, character and beauty to every space."
               data-ar="ننسج الإرث لنصنع جمال الحياة. اكتشفوا سجاداً يضفي الراحة والأناقة والتميز على كل مساحة."
@@ -240,91 +387,197 @@
             </div>
           </div>
         </div>
-        <div
-          class="stage"
-          role="region"
-          tabindex="0"
-          aria-label="Featured carpets"
-          data-label-en="Featured carpets"
-          data-label-ar="مختارات من السجاد"
-        >
-          <div class="scenes">
-            <img
-              src="hero.png"
-              alt="Indigo and gold carpet in a sunlit Saudi majlis"
-              data-alt-en="Indigo and gold carpet in a sunlit Saudi majlis"
-              data-alt-ar="سجادة كحلية وذهبية في مجلس سعودي تضيئه الشمس"
-              class="scene current"
-              width="1329"
-              height="768"
-              fetchpriority="high"
-            />
-            <img
-              src="kashta/kashta-2.webp"
-              alt="Geometric red border of the Kashta carpet in the sand"
-              data-alt-en="Geometric red border of the Kashta carpet in the sand"
-              data-alt-ar="نقوش حمراء هندسية لسجادة كشتة على الرمال"
-              class="scene"
-              aria-hidden="true"
-              loading="lazy"
-            />
-            <img
-              src="bursa/image.webp"
-              alt="Deep red patterned carpet and green sofa in a living room"
-              data-alt-en="Deep red patterned carpet and green sofa in a living room"
-              data-alt-ar="سجادة حمراء مزخرفة مع أريكة خضراء في غرفة المعيشة"
-              class="scene"
-              aria-hidden="true"
-              loading="lazy"
-            />
+      </section>
+      <section id="spaces" class="wrap section">
+        <div class="heading">
+          <div>
+            <div class="tag">
+              <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                <use href="#i-star"></use></svg
+              ><span
+                data-en="OUR WORK IN EVERY SPACE"
+                data-ar="أعمالنا في كل مساحة"
+                >OUR WORK IN EVERY SPACE</span
+              >
+            </div>
+            <h2>
+              <span data-en="Made for the places" data-ar="صُنع للمساحات"
+                >Made for the places</span
+              >
+              <em data-en="that matter." data-ar="التي تهمكم.">that matter.</em>
+            </h2>
           </div>
-          <button
-            class="magnify circle"
-            id="hero-expand"
-            aria-label="View full photograph"
-            data-label-en="View full photograph"
-            data-label-ar="عرض الصورة كاملة"
+          <p
+            data-en="From quiet moments at home to welcoming hospitality and places of worship, discover our carpets in the spaces they serve."
+            data-ar="من لحظات المنزل الهادئة إلى مساحات الضيافة والعبادة، اكتشفوا حضور سجادنا في الأماكن التي نصنعها لأجلكم."
           >
-            <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
-              <use href="#i-expand"></use>
-            </svg>
+            From quiet moments at home to welcoming hospitality and places of
+            worship, discover our carpets in the spaces they serve.
+          </p>
+        </div>
+        <div class="collections">
+          <button class="category" data-gallery="hotel" data-start="1">
+            <span class="category-img"
+              ><img
+                src="canva/hotel.webp"
+                alt="Hotel room with patterned wall-to-wall carpet"
+                data-alt-en="Hotel room with patterned wall-to-wall carpet"
+                data-alt-ar="غرفة فندق بموكيت مزخرف"
+                loading="lazy" /><span class="circle"
+                ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                  <use href="#i-plus"></use></svg></span></span
+            ><span
+              class="collection-label"
+              data-en="01 / HOSPITALITY"
+              data-ar="٠١ / الضيافة"
+              >01 / HOSPITALITY</span
+            ></button
+          ><button class="category" data-gallery="hotel" data-start="0">
+            <span class="category-img"
+              ><img
+                src="canva/corridor.webp"
+                alt="Carpeted hotel corridor"
+                data-alt-en="Carpeted hotel corridor"
+                data-alt-ar="ممر فندق مفروش بالموكيت"
+                loading="lazy" /><span class="circle"
+                ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                  <use href="#i-plus"></use></svg></span></span
+            ><span
+              class="collection-label"
+              data-en="02 / SHARED SPACES"
+              data-ar="٠٢ / المساحات المشتركة"
+              >02 / SHARED SPACES</span
+            ></button
+          ><button class="category" data-gallery="mosque" data-start="0">
+            <span class="category-img"
+              ><img
+                src="canva/mosque.webp"
+                alt="Decorative mosque carpet"
+                data-alt-en="Decorative mosque carpet"
+                data-alt-ar="سجادة مسجد مزخرفة"
+                loading="lazy" /><span class="circle"
+                ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                  <use href="#i-plus"></use></svg></span></span
+            ><span
+              class="collection-label"
+              data-en="03 / PLACES OF WORSHIP"
+              data-ar="٠٣ / أماكن العبادة"
+              >03 / PLACES OF WORSHIP</span
+            ></button
+          ><button class="category" data-gallery="home" data-start="6">
+            <span class="category-img"
+              ><img
+                src="canva/family-rug.webp"
+                alt="Children playing at home on a patterned rug"
+                data-alt-en="Children playing at home on a patterned rug"
+                data-alt-ar="أطفال يلعبون على سجادة مزخرفة في المنزل"
+                loading="lazy" /><span class="circle"
+                ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                  <use href="#i-plus"></use></svg></span></span
+            ><span
+              class="collection-label"
+              data-en="04 / LIFE AT HOME"
+              data-ar="٠٤ / الحياة في المنزل"
+              >04 / LIFE AT HOME</span
+            >
           </button>
-          <div class="stage-foot">
-            <div class="caption" aria-live="polite" aria-atomic="true">
-              <div dir="ltr" class="count">
-                <span id="current">01</span><span class="track"><i></i></span>03
-              </div>
-              <span id="scene-name">The majlis</span>
-            </div>
-            <div class="arrows">
-              <button
-                class="circle"
-                data-step="-1"
-                aria-label="Previous carpet"
-                data-label-en="Previous carpet"
-                data-label-ar="السجادة السابقة"
+        </div>
+      </section>
+      <section id="inspiration" class="wrap section">
+        <div class="heading">
+          <div>
+            <div class="tag">
+              <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                <use href="#i-star"></use></svg
+              ><span
+                data-en="THE ART OF LIVING WELL"
+                data-ar="فن الحياة الجميلة"
+                >THE ART OF LIVING WELL</span
               >
-                <svg
-                  aria-hidden="true"
-                  class="icon dir prev"
-                  viewBox="0 0 24 24"
-                >
-                  <use href="#i-next"></use>
-                </svg>
-              </button>
-              <button
-                class="circle"
-                data-step="1"
-                aria-label="Next carpet"
-                data-label-en="Next carpet"
-                data-label-ar="السجادة التالية"
-              >
-                <svg aria-hidden="true" class="icon dir" viewBox="0 0 24 24">
-                  <use href="#i-next"></use>
-                </svg>
-              </button>
             </div>
+            <h2>
+              <span data-en="Inspired by spaces." data-ar="إلهام من المساحات."
+                >Inspired by spaces.</span
+              >
+              <em data-en="Designed to be lived in." data-ar="تصاميم لتُعاش."
+                >Designed to be lived in.</em
+              >
+            </h2>
           </div>
+          <p
+            data-en="Explore richly patterned carpets and welcoming interiors inspired by our customer, Bursa."
+            data-ar="اكتشفوا نقوش السجاد الغنية والمساحات الدافئة المستوحاة من عميلنا بورصة."
+          >
+            Explore richly patterned carpets and welcoming interiors inspired by
+            our customer, Bursa.
+          </p>
+        </div>
+        <div class="collections">
+          <button class="category" data-gallery="home" data-start="2">
+            <span class="category-img"
+              ><img
+                src="bursa/image_1.webp"
+                alt="Living room with patterned carpet"
+                data-alt-en="Living room with patterned carpet"
+                data-alt-ar="غرفة معيشة بسجادة مزخرفة"
+                loading="lazy" /><span class="circle"
+                ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                  <use href="#i-plus"></use></svg></span></span
+            ><span
+              class="collection-label"
+              data-en="01 / TIMELESS PATTERN"
+              data-ar="٠١ / نقوش خالدة"
+              >01 / TIMELESS PATTERN</span
+            ></button
+          ><button class="category" data-gallery="home" data-start="3">
+            <span class="category-img"
+              ><img
+                src="bursa/image_2.webp"
+                alt="Living room with terracotta carpet"
+                data-alt-en="Living room with terracotta carpet"
+                data-alt-ar="غرفة معيشة بسجادة بلون الطين"
+                loading="lazy" /><span class="circle"
+                ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                  <use href="#i-plus"></use></svg></span></span
+            ><span
+              class="collection-label"
+              data-en="02 / HERITAGE TONES"
+              data-ar="٠٢ / ألوان تراثية"
+              >02 / HERITAGE TONES</span
+            ></button
+          ><button class="category" data-gallery="home" data-start="0">
+            <span class="category-img"
+              ><img
+                src="bursa/image_3.webp"
+                alt="Living room with blue carpet"
+                data-alt-en="Living room with blue carpet"
+                data-alt-ar="غرفة معيشة بسجادة زرقاء"
+                loading="lazy" /><span class="circle"
+                ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                  <use href="#i-plus"></use></svg></span></span
+            ><span
+              class="collection-label"
+              data-en="03 / THE COLOUR STORY"
+              data-ar="٠٣ / حكاية الألوان"
+              >03 / THE COLOUR STORY</span
+            ></button
+          ><button class="category" data-gallery="home" data-start="5">
+            <span class="category-img"
+              ><img
+                src="bursa/image_5.webp"
+                alt="Detailed pattern on a carpet"
+                data-alt-en="Detailed pattern on a carpet"
+                data-alt-ar="تفاصيل النقوش على السجادة"
+                loading="lazy" /><span class="circle"
+                ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                  <use href="#i-plus"></use></svg></span></span
+            ><span
+              class="collection-label"
+              data-en="04 / WOVEN DETAIL"
+              data-ar="٠٤ / تفاصيل النسيج"
+              >04 / WOVEN DETAIL</span
+            >
+          </button>
         </div>
       </section>
       <section
@@ -649,99 +902,90 @@
           </div>
         </div>
       </section>
-      <section id="spaces" class="wrap section">
-        <div class="heading">
-          <div>
-            <div class="tag">
-              <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
-                <use href="#i-star"></use></svg
-              ><span
-                data-en="OUR WORK IN EVERY SPACE"
-                data-ar="أعمالنا في كل مساحة"
-                >OUR WORK IN EVERY SPACE</span
-              >
-            </div>
-            <h2>
-              <span data-en="Made for the places" data-ar="صُنع للمساحات"
-                >Made for the places</span
-              >
-              <em data-en="that matter." data-ar="التي تهمكم.">that matter.</em>
-            </h2>
-          </div>
-          <p
-            data-en="From quiet moments at home to welcoming hospitality and places of worship, discover our carpets in the spaces they serve."
-            data-ar="من لحظات المنزل الهادئة إلى مساحات الضيافة والعبادة، اكتشفوا حضور سجادنا في الأماكن التي نصنعها لأجلكم."
+      <section id="kashta">
+        <div class="kashta-art">
+          <button
+            class="photo-open"
+            data-gallery="kashta"
+            aria-label="Enlarge the Kashta photograph"
+            data-label-en="Enlarge the Kashta photograph"
+            data-label-ar="تكبير صورة كشتة"
           >
-            From quiet moments at home to welcoming hospitality and places of
-            worship, discover our carpets in the spaces they serve.
-          </p>
-        </div>
-        <div class="collections">
-          <button class="category" data-gallery="hotel" data-start="1">
-            <span class="category-img"
-              ><img
-                src="canva/hotel.webp"
-                alt="Hotel room with patterned wall-to-wall carpet"
-                data-alt-en="Hotel room with patterned wall-to-wall carpet"
-                data-alt-ar="غرفة فندق بموكيت مزخرف"
-                loading="lazy" /><span class="circle"
-                ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
-                  <use href="#i-plus"></use></svg></span></span
-            ><span
-              class="collection-label"
-              data-en="01 / HOSPITALITY"
-              data-ar="٠١ / الضيافة"
-              >01 / HOSPITALITY</span
-            ></button
-          ><button class="category" data-gallery="hotel" data-start="0">
-            <span class="category-img"
-              ><img
-                src="canva/corridor.webp"
-                alt="Carpeted hotel corridor"
-                data-alt-en="Carpeted hotel corridor"
-                data-alt-ar="ممر فندق مفروش بالموكيت"
-                loading="lazy" /><span class="circle"
-                ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
-                  <use href="#i-plus"></use></svg></span></span
-            ><span
-              class="collection-label"
-              data-en="02 / SHARED SPACES"
-              data-ar="٠٢ / المساحات المشتركة"
-              >02 / SHARED SPACES</span
-            ></button
-          ><button class="category" data-gallery="mosque" data-start="0">
-            <span class="category-img"
-              ><img
-                src="canva/mosque.webp"
-                alt="Decorative mosque carpet"
-                data-alt-en="Decorative mosque carpet"
-                data-alt-ar="سجادة مسجد مزخرفة"
-                loading="lazy" /><span class="circle"
-                ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
-                  <use href="#i-plus"></use></svg></span></span
-            ><span
-              class="collection-label"
-              data-en="03 / PLACES OF WORSHIP"
-              data-ar="٠٣ / أماكن العبادة"
-              >03 / PLACES OF WORSHIP</span
-            ></button
-          ><button class="category" data-gallery="home" data-start="6">
-            <span class="category-img"
-              ><img
-                src="canva/family-rug.webp"
-                alt="Children playing at home on a patterned rug"
-                data-alt-en="Children playing at home on a patterned rug"
-                data-alt-ar="أطفال يلعبون على سجادة مزخرفة في المنزل"
-                loading="lazy" /><span class="circle"
-                ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
-                  <use href="#i-plus"></use></svg></span></span
-            ><span
-              class="collection-label"
-              data-en="04 / LIFE AT HOME"
-              data-ar="٠٤ / الحياة في المنزل"
-              >04 / LIFE AT HOME</span
-            >
+            <img
+              src="kashta/kashta-1.webp"
+              alt="Family gathered on the Kashta carpet in the desert"
+              data-alt-en="Family gathered on the Kashta carpet in the desert"
+              data-alt-ar="عائلة مجتمعة على سجادة كشتة في الصحراء"
+              loading="lazy"
+            /><span class="circle"
+              ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                <use href="#i-expand"></use></svg
+            ></span>
           </button>
+        </div>
+        <div class="kashta-copy">
+          <div class="tag">
+            <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <use href="#i-star"></use></svg
+            ><span
+              data-en="AN AL HAYAT PREMIUM DESIGN"
+              data-ar="تصميم مميز من الحياة"
+              >AN AL HAYAT PREMIUM DESIGN</span
+            >
+          </div>
+          <h2>
+            <span data-en="The art of" data-ar="فن">The art of</span>
+            <em data-en="Kashta." data-ar="الكشتة.">Kashta.</em>
+          </h2>
+          <p
+            data-en="One design, three perspectives. A celebration of the moments that bring us together."
+            data-ar="تصميم واحد بثلاث زوايا، يحتفي باللحظات التي تجمعنا."
+          >
+            One design, three perspectives. A celebration of the moments that
+            bring us together.
+          </p>
+          <div class="thumbs">
+            <button
+              aria-pressed="true"
+              aria-label="Setting"
+              data-label-en="Setting"
+              data-label-ar="المشهد"
+            >
+              <img alt="" loading="lazy" src="kashta/kashta-1.webp" /><span
+                data-en="Kashta"
+                data-ar="كشتة"
+                >Kashta</span
+              ></button
+            ><button
+              aria-pressed="false"
+              aria-label="Border detail"
+              data-label-en="Border detail"
+              data-label-ar="تفاصيل الحافة"
+            >
+              <img alt="" loading="lazy" src="kashta/kashta-2.webp" /><span
+                data-en="Kashta"
+                data-ar="كشتة"
+                >Kashta</span
+              ></button
+            ><button
+              aria-pressed="false"
+              aria-label="Gathering"
+              data-label-en="Gathering"
+              data-label-ar="الجلسة"
+            >
+              <img alt="" loading="lazy" src="kashta/kashta-3.webp" /><span
+                data-en="Kashta"
+                data-ar="كشتة"
+                >Kashta</span
+              >
+            </button>
+          </div>
+          <a class="inline" href="#contact" data-subject="4"
+            ><span data-en="Enquire about Kashta" data-ar="استفسر عن كشتة"
+              >Enquire about Kashta</span
+            ><svg aria-hidden="true" class="icon dir" viewBox="0 0 24 24">
+              <use href="#i-diag"></use></svg
+          ></a>
         </div>
       </section>
       <section id="expertise" class="wrap section">
@@ -830,189 +1074,6 @@
               Listening and responding to our clients’ needs and desires.
             </p>
           </article>
-        </div>
-      </section>
-      <section id="kashta">
-        <div class="kashta-art">
-          <button
-            class="photo-open"
-            data-gallery="kashta"
-            aria-label="Enlarge the Kashta photograph"
-            data-label-en="Enlarge the Kashta photograph"
-            data-label-ar="تكبير صورة كشتة"
-          >
-            <img
-              src="kashta/kashta-1.webp"
-              alt="Family gathered on the Kashta carpet in the desert"
-              data-alt-en="Family gathered on the Kashta carpet in the desert"
-              data-alt-ar="عائلة مجتمعة على سجادة كشتة في الصحراء"
-              loading="lazy"
-            /><span class="circle"
-              ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
-                <use href="#i-expand"></use></svg
-            ></span>
-          </button>
-        </div>
-        <div class="kashta-copy">
-          <div class="tag">
-            <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
-              <use href="#i-star"></use></svg
-            ><span
-              data-en="AN AL HAYAT PREMIUM DESIGN"
-              data-ar="تصميم مميز من الحياة"
-              >AN AL HAYAT PREMIUM DESIGN</span
-            >
-          </div>
-          <h2>
-            <span data-en="The art of" data-ar="فن">The art of</span>
-            <em data-en="Kashta." data-ar="الكشتة.">Kashta.</em>
-          </h2>
-          <p
-            data-en="One design, three perspectives. A celebration of the moments that bring us together."
-            data-ar="تصميم واحد بثلاث زوايا، يحتفي باللحظات التي تجمعنا."
-          >
-            One design, three perspectives. A celebration of the moments that
-            bring us together.
-          </p>
-          <div class="thumbs">
-            <button
-              aria-pressed="true"
-              aria-label="Setting"
-              data-label-en="Setting"
-              data-label-ar="المشهد"
-            >
-              <img alt="" loading="lazy" src="kashta/kashta-1.webp" /><span
-                data-en="Kashta"
-                data-ar="كشتة"
-                >Kashta</span
-              ></button
-            ><button
-              aria-pressed="false"
-              aria-label="Border detail"
-              data-label-en="Border detail"
-              data-label-ar="تفاصيل الحافة"
-            >
-              <img alt="" loading="lazy" src="kashta/kashta-2.webp" /><span
-                data-en="Kashta"
-                data-ar="كشتة"
-                >Kashta</span
-              ></button
-            ><button
-              aria-pressed="false"
-              aria-label="Gathering"
-              data-label-en="Gathering"
-              data-label-ar="الجلسة"
-            >
-              <img alt="" loading="lazy" src="kashta/kashta-3.webp" /><span
-                data-en="Kashta"
-                data-ar="كشتة"
-                >Kashta</span
-              >
-            </button>
-          </div>
-          <a class="inline" href="#contact" data-subject="4"
-            ><span data-en="Enquire about Kashta" data-ar="استفسر عن كشتة"
-              >Enquire about Kashta</span
-            ><svg aria-hidden="true" class="icon dir" viewBox="0 0 24 24">
-              <use href="#i-diag"></use></svg
-          ></a>
-        </div>
-      </section>
-      <section id="inspiration" class="wrap section">
-        <div class="heading">
-          <div>
-            <div class="tag">
-              <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
-                <use href="#i-star"></use></svg
-              ><span
-                data-en="THE ART OF LIVING WELL"
-                data-ar="فن الحياة الجميلة"
-                >THE ART OF LIVING WELL</span
-              >
-            </div>
-            <h2>
-              <span data-en="Inspired by spaces." data-ar="إلهام من المساحات."
-                >Inspired by spaces.</span
-              >
-              <em data-en="Designed to be lived in." data-ar="تصاميم لتُعاش."
-                >Designed to be lived in.</em
-              >
-            </h2>
-          </div>
-          <p
-            data-en="Explore richly patterned carpets and welcoming interiors inspired by our customer, Bursa."
-            data-ar="اكتشفوا نقوش السجاد الغنية والمساحات الدافئة المستوحاة من عميلنا بورصة."
-          >
-            Explore richly patterned carpets and welcoming interiors inspired by
-            our customer, Bursa.
-          </p>
-        </div>
-        <div class="collections">
-          <button class="category" data-gallery="home" data-start="2">
-            <span class="category-img"
-              ><img
-                src="bursa/image_1.webp"
-                alt="Living room with patterned carpet"
-                data-alt-en="Living room with patterned carpet"
-                data-alt-ar="غرفة معيشة بسجادة مزخرفة"
-                loading="lazy" /><span class="circle"
-                ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
-                  <use href="#i-plus"></use></svg></span></span
-            ><span
-              class="collection-label"
-              data-en="01 / TIMELESS PATTERN"
-              data-ar="٠١ / نقوش خالدة"
-              >01 / TIMELESS PATTERN</span
-            ></button
-          ><button class="category" data-gallery="home" data-start="3">
-            <span class="category-img"
-              ><img
-                src="bursa/image_2.webp"
-                alt="Living room with terracotta carpet"
-                data-alt-en="Living room with terracotta carpet"
-                data-alt-ar="غرفة معيشة بسجادة بلون الطين"
-                loading="lazy" /><span class="circle"
-                ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
-                  <use href="#i-plus"></use></svg></span></span
-            ><span
-              class="collection-label"
-              data-en="02 / HERITAGE TONES"
-              data-ar="٠٢ / ألوان تراثية"
-              >02 / HERITAGE TONES</span
-            ></button
-          ><button class="category" data-gallery="home" data-start="0">
-            <span class="category-img"
-              ><img
-                src="bursa/image_3.webp"
-                alt="Living room with blue carpet"
-                data-alt-en="Living room with blue carpet"
-                data-alt-ar="غرفة معيشة بسجادة زرقاء"
-                loading="lazy" /><span class="circle"
-                ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
-                  <use href="#i-plus"></use></svg></span></span
-            ><span
-              class="collection-label"
-              data-en="03 / THE COLOUR STORY"
-              data-ar="٠٣ / حكاية الألوان"
-              >03 / THE COLOUR STORY</span
-            ></button
-          ><button class="category" data-gallery="home" data-start="5">
-            <span class="category-img"
-              ><img
-                src="bursa/image_5.webp"
-                alt="Detailed pattern on a carpet"
-                data-alt-en="Detailed pattern on a carpet"
-                data-alt-ar="تفاصيل النقوش على السجادة"
-                loading="lazy" /><span class="circle"
-                ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
-                  <use href="#i-plus"></use></svg></span></span
-            ><span
-              class="collection-label"
-              data-en="04 / WOVEN DETAIL"
-              data-ar="٠٤ / تفاصيل النسيج"
-              >04 / WOVEN DETAIL</span
-            >
-          </button>
         </div>
       </section>
       <section id="partners">
@@ -1190,8 +1251,8 @@
         </div>
       </section>
       <section id="contact">
-        <div class="wrap section editorial">
-          <div>
+        <div class="wrap section">
+          <div class="contact-heading">
             <div class="tag">
               <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
                 <use href="#i-star"></use></svg
@@ -1215,143 +1276,149 @@
               Tell us about your space, your ideas and what you envision. We'd
               love to hear from you.
             </p>
-            <address>
-              <strong data-en="CALL US" data-ar="اتصل بنا">CALL US</strong
-              ><a href="tel:+966599004206"
-                ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
-                  <use href="#i-phone"></use></svg
-                ><bdi dir="ltr">+966 59 900 4206</bdi></a
-              >
-              <strong data-en="EMAIL US" data-ar="راسلنا">EMAIL US</strong
-              ><a href="mailto:Info@alhayat-carpet.com"
-                ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
-                  <use href="#i-mail"></use></svg
-                ><bdi dir="ltr">Info@alhayat-carpet.com</bdi></a
-              >
-            </address>
           </div>
-          <form id="brief">
-            <label for="topic"
-              ><span data-en="I’m interested in" data-ar="أرغب في الاستفسار عن"
-                >I’m interested in</span
-              ></label
-            >
-            <div class="select">
-              <select id="topic">
-                <option
-                  value="0"
-                  data-en="General enquiry"
-                  data-ar="استفسار عام"
+          <div class="editorial">
+            <div>
+              <address>
+                <strong data-en="CALL US" data-ar="اتصل بنا">CALL US</strong
+                ><a href="tel:+966599004206"
+                  ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                    <use href="#i-phone"></use></svg
+                  ><bdi dir="ltr">+966 59 900 4206</bdi></a
                 >
-                  General enquiry
-                </option>
-                <option
-                  value="1"
-                  data-en="Wholesale &amp; OEM"
-                  data-ar="البيع بالجملة والتصنيع للغير"
+                <strong data-en="EMAIL US" data-ar="راسلنا">EMAIL US</strong
+                ><a href="mailto:Info@alhayat-carpet.com"
+                  ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                    <use href="#i-mail"></use></svg
+                  ><bdi dir="ltr">Info@alhayat-carpet.com</bdi></a
                 >
-                  Wholesale &amp; OEM
-                </option>
-                <option
-                  value="2"
-                  data-en="Project carpets"
-                  data-ar="موكيت المشاريع"
-                >
-                  Project carpets
-                </option>
-                <option
-                  value="3"
-                  data-en="Custom designs"
-                  data-ar="تصاميم حسب الطلب"
-                >
-                  Custom designs
-                </option>
-                <option value="4" data-en="Kashta" data-ar="كشتة">
-                  Kashta
-                </option>
-                <option value="5" data-en="Area rugs" data-ar="سجاد منزلي">
-                  Area rugs
-                </option>
-                <option value="6" data-en="Hospitality" data-ar="الضيافة">
-                  Hospitality
-                </option>
-                <option
-                  value="7"
-                  data-en="Mosque carpets"
-                  data-ar="سجاد المساجد"
-                >
-                  Mosque carpets
-                </option>
-                <option
-                  value="8"
-                  data-en="Office carpets"
-                  data-ar="موكيت المكاتب"
-                >
-                  Office carpets
-                </option></select
-              ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
-                <use href="#i-drop"></use>
-              </svg>
+              </address>
             </div>
-            <div id="picked" hidden>
-              <img alt="" width="64" height="48" /><span></span
-              ><button
-                type="button"
-                aria-label="Remove design"
-                data-label-en="Remove design"
-                data-label-ar="إزالة التصميم"
+            <form id="brief">
+              <label for="topic"
+                ><span
+                  data-en="I’m interested in"
+                  data-ar="أرغب في الاستفسار عن"
+                  >I’m interested in</span
+                ></label
               >
-                <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
-                  <use href="#i-close"></use>
+              <div class="select">
+                <select id="topic">
+                  <option
+                    value="0"
+                    data-en="General enquiry"
+                    data-ar="استفسار عام"
+                  >
+                    General enquiry
+                  </option>
+                  <option
+                    value="1"
+                    data-en="Wholesale &amp; OEM"
+                    data-ar="البيع بالجملة والتصنيع للغير"
+                  >
+                    Wholesale &amp; OEM
+                  </option>
+                  <option
+                    value="2"
+                    data-en="Project carpets"
+                    data-ar="موكيت المشاريع"
+                  >
+                    Project carpets
+                  </option>
+                  <option
+                    value="3"
+                    data-en="Custom designs"
+                    data-ar="تصاميم حسب الطلب"
+                  >
+                    Custom designs
+                  </option>
+                  <option value="4" data-en="Kashta" data-ar="كشتة">
+                    Kashta
+                  </option>
+                  <option value="5" data-en="Area rugs" data-ar="سجاد منزلي">
+                    Area rugs
+                  </option>
+                  <option value="6" data-en="Hospitality" data-ar="الضيافة">
+                    Hospitality
+                  </option>
+                  <option
+                    value="7"
+                    data-en="Mosque carpets"
+                    data-ar="سجاد المساجد"
+                  >
+                    Mosque carpets
+                  </option>
+                  <option
+                    value="8"
+                    data-en="Office carpets"
+                    data-ar="موكيت المكاتب"
+                  >
+                    Office carpets
+                  </option></select
+                ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                  <use href="#i-drop"></use>
                 </svg>
-              </button>
-            </div>
-            <label for="requirements"
-              ><span
-                data-en="Project details (optional)"
-                data-ar="تفاصيل المشروع (اختياري)"
-                >Project details (optional)</span
-              ></label
-            >
-            <textarea
-              rows="3"
-              dir="auto"
-              maxlength="650"
-              id="requirements"
-              placeholder="Room dimensions, quantities or design ideas…"
-            ></textarea>
-            <div class="actions">
-              <button class="btn cream" type="submit">
-                <span data-en="Open email draft" data-ar="فتح مسودة بريد"
-                  >Open email draft</span
-                ><svg aria-hidden="true" class="icon dir" viewBox="0 0 24 24">
-                  <use href="#i-diag"></use>
-                </svg>
-              </button>
-              <button type="button" class="inline" id="copy">
-                <span data-en="Copy enquiry" data-ar="نسخ الاستفسار"
-                  >Copy enquiry</span
+              </div>
+              <div id="picked" hidden>
+                <img alt="" width="64" height="48" /><span></span
+                ><button
+                  type="button"
+                  aria-label="Remove design"
+                  data-label-en="Remove design"
+                  data-label-ar="إزالة التصميم"
                 >
-              </button>
-            </div>
-            <p
-              id="status"
-              role="status"
-              data-en="Review and send from your email app."
-              data-ar="راجع الرسالة وأرسلها من تطبيق بريدك الإلكتروني."
-            >
-              Review and send from your email app.
-            </p>
-            <textarea
-              id="manual"
-              rows="4"
-              readonly
-              hidden
-              aria-label="Your enquiry"
-              data-label-en="Your enquiry"
-              data-label-ar="استفسارك"
-            ></textarea>
-          </form>
+                  <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                    <use href="#i-close"></use>
+                  </svg>
+                </button>
+              </div>
+              <label for="requirements"
+                ><span
+                  data-en="Project details (optional)"
+                  data-ar="تفاصيل المشروع (اختياري)"
+                  >Project details (optional)</span
+                ></label
+              >
+              <textarea
+                rows="3"
+                dir="auto"
+                maxlength="650"
+                id="requirements"
+                placeholder="Room dimensions, quantities or design ideas…"
+              ></textarea>
+              <div class="actions">
+                <button class="btn cream" type="submit">
+                  <span data-en="Open email draft" data-ar="فتح مسودة بريد"
+                    >Open email draft</span
+                  ><svg aria-hidden="true" class="icon dir" viewBox="0 0 24 24">
+                    <use href="#i-diag"></use>
+                  </svg>
+                </button>
+                <button type="button" class="inline" id="copy">
+                  <span data-en="Copy enquiry" data-ar="نسخ الاستفسار"
+                    >Copy enquiry</span
+                  >
+                </button>
+              </div>
+              <p
+                id="status"
+                role="status"
+                data-en="Review and send from your email app."
+                data-ar="راجع الرسالة وأرسلها من تطبيق بريدك الإلكتروني."
+              >
+                Review and send from your email app.
+              </p>
+              <textarea
+                id="manual"
+                rows="4"
+                readonly
+                hidden
+                aria-label="Your enquiry"
+                data-label-en="Your enquiry"
+                data-label-ar="استفسارك"
+              ></textarea>
+            </form>
+          </div>
         </div>
       </section>
     </main>
@@ -1419,6 +1486,7 @@
           >
         </div>
         <div class="legal">
+          <button type="button" id="privacy-open" class="policy-link" aria-haspopup="dialog" aria-controls="privacy-settings" hidden data-en="Privacy &amp; cookies" data-ar="الخصوصية وملفات تعريف الارتباط">Privacy &amp; cookies</button>
           <bdi>© 2026 AL HAYAT CARPET FACTORY</bdi
           ><span data-en="MADE WITH INTENTION. ✳" data-ar="صُنع بعناية. ✳"
             >MADE WITH INTENTION. ✳</span
@@ -1426,6 +1494,14 @@
         </div>
       </div>
     </footer>
+    <a class="contact-link" href="#contact"
+      ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+        <path d="M7.1 19.1 3 21l1.3-4.4A9.3 9.3 0 1 1 7.1 19.1Z" />
+        <path d="M8 10h8M8 14h5" /></svg
+      ><span data-en="Let's talk ↗" data-ar="تواصل معنا ↗"
+        >Let's talk ↗</span
+      ></a
+    >
     <dialog id="viewer" aria-labelledby="view-title">
       <div class="lightbox">
         <div class="viewer-top">
@@ -1483,5 +1559,23 @@
         </div>
       </div>
     </dialog>
+
+    <section id="analytics-choice" aria-labelledby="consent-heading" hidden>
+      <div class="privacy-text">
+        <strong id="consent-heading" data-en="Optional analytics" data-ar="التحليلات اختيارية">Optional analytics</strong>
+        <p id="consent-summary" data-en="With your permission, we use Google Analytics cookies to count visits and see which designs and contact options people use." data-ar="بموافقتك، نستخدم ملفات تعريف الارتباط من «إحصاءات Google» لقياس الزيارات ومعرفة التصاميم وطرق التواصل التي تهم زوارنا.">With your permission, we use Google Analytics cookies to count visits and see which designs and contact options people use.</p>
+        <button type="button" class="policy-link" id="privacy-more" aria-haspopup="dialog" aria-controls="privacy-settings" data-en="Privacy details" data-ar="تفاصيل الخصوصية">Privacy details</button>
+      </div>
+      <div class="privacy-actions"><button type="button" data-choice="deny" data-en="Reject analytics" data-ar="رفض التحليلات">Reject analytics</button><button type="button" data-choice="allow" data-en="Allow analytics" data-ar="السماح بالتحليلات">Allow analytics</button></div>
+    </section>
+    <dialog id="privacy-settings" aria-labelledby="privacy-heading" aria-describedby="privacy-description">
+      <div class="privacy-top"><h2 id="privacy-heading" tabindex="-1" autofocus data-en="Privacy &amp; cookies" data-ar="الخصوصية وملفات تعريف الارتباط">Privacy &amp; cookies</h2><button type="button" id="privacy-close" data-en="Close" data-ar="إغلاق">Close</button></div>
+      <p id="privacy-description" data-en="The site works without analytics. If you allow it, Google Analytics 4 uses first-party cookies for up to 90 days to measure visits, gallery views and contact or enquiry clicks." data-ar="يمكنك استخدام الموقع دون تحليلات. إذا وافقت، تستخدم «إحصاءات Google‏ 4» ملفات تعريف ارتباط خاصة بموقعنا لمدة تصل إلى ٩٠ يومًا لقياس الزيارات ومشاهدات التصاميم والنقرات على خيارات التواصل والاستفسار.">The site works without analytics. If you allow it, Google Analytics 4 uses first-party cookies for up to 90 days to measure visits, gallery views and contact or enquiry clicks.</p>
+      <p class="privacy-note" data-en="Google receives a browser identifier, device information and general activity categories. Google processes your IP address to estimate a broad location. Advertising features are off. We exclude enquiry text, contact details, search terms and full links from our events." data-ar="تتلقى Google معرّفًا للمتصفح ومعلومات عن الجهاز وفئات عامة للنشاط، وتعالج عنوان الإنترنت لتقدير الموقع الجغرافي التقريبي. ميزات الإعلانات معطّلة. نستبعد من الأحداث نص الاستفسار وبيانات الاتصال وعبارات البحث والروابط الكاملة.">Google receives a browser identifier, device information and general activity categories. Google processes your IP address to estimate a broad location. Advertising features are off. We exclude enquiry text, contact details, search terms and full links from our events.</p>
+      <p class="privacy-note" data-en="This browser stores your language and, for up to 180 days, your choice on this site. You can withdraw here at any time. Withdrawal stops future measurement and clears our analytics cookies. It does not erase past data." data-ar="يحفظ المتصفح لغتك واختيارك على هذا الموقع، ويُحفظ الاختيار لمدة تصل إلى ١٨٠ يومًا. يمكنك سحب موافقتك من هنا في أي وقت لإيقاف القياس وحذف ملفات تعريف الارتباط الخاصة بالتحليلات. لا يترتب على ذلك حذف البيانات السابقة.">This browser stores your language and, for up to 180 days, your choice on this site. You can withdraw here at any time. Withdrawal stops future measurement and clears our analytics cookies. It does not erase past data.</p>
+      <p id="analytics-state" role="status"></p>
+      <div class="privacy-actions"><button type="button" data-choice="deny" data-en="Reject analytics" data-ar="رفض التحليلات">Reject analytics</button><button type="button" data-choice="allow" data-en="Allow analytics" data-ar="السماح بالتحليلات">Allow analytics</button></div>
+    </dialog>
+    <div id="privacy-result" role="status" aria-live="polite" aria-atomic="true"></div>
   </body>
 </html>

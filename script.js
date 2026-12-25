@@ -461,3 +461,20 @@ $("#copy").addEventListener("click", async () => {
     );
   }
 });
+
+// Keep the enquiry shortcut clear of the form, footer and expanded menu.
+const shortcut = $(".contact-link");
+function checkShortcut() {
+  shortcut.hidden =
+    (innerWidth <= 750 &&
+      $(".hero").getBoundingClientRect().bottom > innerHeight - 76) ||
+    $("#contact").getBoundingClientRect().top <= innerHeight - 54 ||
+    nav.classList.contains("open");
+}
+new MutationObserver(checkShortcut).observe(nav, {
+  attributes: true,
+  attributeFilter: ["class"],
+});
+window.addEventListener("scroll", checkShortcut, { passive: true });
+window.addEventListener("resize", checkShortcut);
+checkShortcut();
